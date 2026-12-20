@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+ <defs>
+  <radialGradient id="shadow"><stop stop-color="#123e37" stop-opacity=".55"/><stop offset=".65" stop-color="#2b534c" stop-opacity=".19"/><stop offset="1" stop-color="#2b534c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="base">
+   <stop stop-color="#397c76"/><stop offset=".12" stop-color="#65bbb1"/><stop offset=".39" stop-color="#508e86"/><stop offset=".89" stop-color="#205954"/><stop offset="1" stop-color="#61a6a2"/>
+  </linearGradient>
+  <linearGradient id="shell">
+   <stop stop-color="#72d3ba"/><stop offset=".07" stop-color="#8de8cc"/><stop offset=".26" stop-color="#acffe0"/><stop offset=".49" stop-color="#87eec8"/><stop offset=".74" stop-color="#52c1a7"/><stop offset=".91" stop-color="#31a18f"/><stop offset="1" stop-color="#6cc8b1"/>
+  </linearGradient>
+  <linearGradient id="rim" x2=".33" y2="1"><stop stop-color="#59b09e"/><stop offset=".24" stop-color="#dbfff4"/><stop offset=".6" stop-color="#88dcca"/><stop offset="1" stop-color="#a5f9e0"/></linearGradient>
+  <linearGradient id="steel" x2=".94" y2=".27">
+   <stop stop-color="#859095"/><stop offset=".1" stop-color="#fff"/><stop offset=".22" stop-color="#8da2a8"/><stop offset=".32" stop-color="#fbffff"/><stop offset=".55" stop-color="#8d9a9f"/><stop offset=".71" stop-color="#e2ecef"/><stop offset=".83" stop-color="#78868b"/><stop offset=".94" stop-color="#fff"/><stop offset="1" stop-color="#839195"/>
+  </linearGradient>
+  <linearGradient id="curved">
+   <stop stop-color="#657777"/><stop offset=".085" stop-color="#ccdad8"/><stop offset=".18" stop-color="#7d8d8d"/><stop offset=".33" stop-color="#495e68"/><stop offset=".52" stop-color="#adbcc0"/><stop offset=".65" stop-color="#e6eff2"/><stop offset=".73" stop-color="#fff"/><stop offset=".82" stop-color="#c4d0d3"/><stop offset=".98" stop-color="#5e7379"/>
+  </linearGradient>
+  <linearGradient id="depth" x2="0" y2="1">
+   <stop stop-color="#152c37" stop-opacity=".58"/><stop offset=".38" stop-color="#95a0a1" stop-opacity="0"/><stop offset=".81" stop-color="#e8edef" stop-opacity=".4"/><stop offset=".96" stop-color="#fff" stop-opacity=".9"/>
+  </linearGradient>
+  <radialGradient id="bottom" cy=".96" r=".9">
+   <stop stop-color="#8fa6a8"/><stop offset=".57" stop-color="#e0e7ec"/><stop offset=".78" stop-color="#f4f9fa"/><stop offset="1" stop-color="#c4cfd2"/>
+  </radialGradient>
+  <clipPath id="well"><ellipse cx="120" cy="90" rx="75" ry="32.5"/></clipPath>
+ </defs>
+ <ellipse cx="122" cy="169" rx="117" ry="36" fill="url(#shadow)"/>
+ <path d="M17 146C10 218 230 218 223 146L216 136H23Z" fill="url(#base)"/>
+ <path d="M29 84C45 37 195 37 211 84L225 139C234 211 6 211 15 139Z" fill="url(#shell)"/>
+ <ellipse cx="120" cy="91" rx="92" ry="44" fill="url(#rim)"/>
+ <ellipse cx="120" cy="93" rx="84" ry="38" fill="#3b9384"/>
+ <ellipse cx="120" cy="91" rx="83.5" ry="37.4" fill="url(#steel)" stroke="#c7dadb" stroke-width="2.4"/>
+ <ellipse cx="120" cy="89.5" rx="82" ry="36.2" fill="none" stroke="white" stroke-width="2.2" opacity=".86"/>
+ <ellipse cx="120" cy="90" rx="75" ry="32.5" fill="url(#curved)" stroke="#f3fcfc" stroke-width="1.8"/>
+ <g clip-path="url(#well)">
+  <path d="M39 67Q116 34 200 67V99Q120 48 39 102Z" fill="#21323c" opacity=".18"/>
+  <ellipse cx="120" cy="90" rx="75" ry="32.5" fill="url(#depth)"/>
+  <ellipse cx="120" cy="117" rx="61" ry="25" fill="url(#bottom)"/>
+  <ellipse cx="120" cy="116" rx="57" ry="21" stroke="#fff" stroke-opacity=".76" stroke-width="1.3" fill="none"/>
+ </g>
+ <path d="M33 82C47 52 110 45 149 52M39 112C65 136 136 143 181 124" stroke="#eefff9" stroke-opacity=".65" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+ <g fill="#4acd9f" opacity=".6">
+  <ellipse cx="109" cy="150" rx="2.8" ry="3.6" transform="rotate(-29 109 150)"/>
+  <ellipse cx="116" cy="146" rx="3" ry="4.1"/>
+  <ellipse cx="124" cy="146" rx="3" ry="4.1"/>
+  <ellipse cx="131" cy="150" rx="2.8" ry="3.6" transform="rotate(29 131 150)"/>
+  <path d="M120 152C113 152 107 165 114 165Q120 163 126 165C133 165 127 152 120 152Z"/>
+ </g>
+</svg>

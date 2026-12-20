@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 370" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#182c78"/><stop offset=".33" stop-color="#646fc4"/><stop offset=".62" stop-color="#c485c1"/><stop offset=".84" stop-color="#ffa679"/><stop offset="1" stop-color="#ffd992"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#ffbd92"/><stop offset=".2" stop-color="#d1889a"/><stop offset="1" stop-color="#343773"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fffadc"/><stop offset="1" stop-color="#ffc188" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff4ad" stop-opacity=".87"/><stop offset="1" stop-color="#ffa086" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h380v240H0z"/>
+  <ellipse cx="148" cy="211" rx="140" ry="130" fill="url(#glow)"/>
+  <circle cx="148" cy="212" r="35" fill="#fffcde"/>
+  <path fill="#675ca4" d="M0 172 31 183 50 201 90 210 110 224 133 229 134 240H0Z"/>
+  <path fill="#2e376c" d="m0 186 47 22 37 7 28 25H0Z"/>
+  <path fill="url(#sea)" d="M0 237h380v133H0z"/>
+  <path fill="url(#shine)" d="M123 237h54l9 4h-72Zm2 6h37l19 3h-62l-14-2Zm4 5h46l-9 3h-58Zm-17 7 32-1 46 3-61 2Zm3 9 22-2 40 1 9 2-49 2Zm-3 5 39-1 20 4-42 1-19-3Zm15 9 47-2 13 3-47 5-35-3Zm-18 9 66-1 17 4-71 2Zm9 14 29-4 26 2 7 5h-68Zm-8 7 54-3 24 8-61 1Z"/>
+  <path d="M120 158q7-3 12 4 3-7 10-8m12-7q5-1 9 3 4-6 9-5m-77-8q6 0 10 2 3-4 9-6" stroke="#372e50" fill="none" stroke-width="2" stroke-linecap="round"/>
+  <path fill="#ffe4c5" d="m240 172 10 0 7 61h-25z"/>
+  <path fill="#af3a3b" d="M238 185h14l1 11h-17Zm-3 23h19l2 11h-22Z"/>
+  <path fill="#303057" d="M235 168h20v6h-20zm9-20 12 10h-22z"/>
+  <path fill="#fff99d" stroke="#252044" stroke-width="2" d="M239 158h12v10h-12Z"/>
+  <path fill="#2e2a4d" d="m190 248 39-25 23-4 13 3 12-19 25 4 26-26 52-17v85Z"/>
+  <path fill="#141c39" d="m0 314 48-18 29 20 47 13 28-2 71-49 50-12 27-33 80-56v193H0Z"/>
+</svg>

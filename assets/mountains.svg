@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="s" x2="0" y2="1"><stop stop-color="#362068"/><stop offset=".22" stop-color="#a44582"/><stop offset=".46" stop-color="#ff826b"/><stop offset=".58" stop-color="#fed196"/><stop offset=".58" stop-color="#ff9674"/><stop offset="1" stop-color="#6a215b"/></linearGradient>
+    <linearGradient id="m" x2="0" y2="1"><stop stop-color="#fff9cb"/><stop offset="1" stop-color="#ffb677" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path fill="url(#s)" d="M0 0h640v340H0z"/>
+  <circle fill="#ffecb8" cx="420" cy="154" r="70"/>
+  <path fill="url(#m)" d="m356 198 130 0 54 140-249 2Z"/>
+  <path fill="#ea716b" d="M0 56 60 80 94 62 130 91 200 75 252 135 272 121 366 190l26 7H0Zm640 9-65 82-33-43-45 37-16 34-42 22h201Z"/>
+  <path fill="#9c3d61" d="m0 59 43 23 31 4 69 72 33-6 133 43 40 12H0Zm640 54-44 20-37 43-24 4-35 27h140Z"/>
+  <path fill="#562452" d="m0 110 46 38 43 36 50 23 74 15 8 5H0Zm640 40-55 34-30 29-45 11-49 26h179Z"/>
+  <path fill="#1d1636" d="M0 212 132 257 263 306 442 304 550 240 640 198v142H0Z"/>
+  <path fill="#141226" d="M0 285 153 267 296 317 360 326 551 273 640 244v96H0Z"/>
+</svg>

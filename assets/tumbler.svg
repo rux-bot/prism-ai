@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+ <defs>
+  <radialGradient id="contact"><stop stop-color="#5e3926" stop-opacity=".42"/><stop offset=".56" stop-color="#815637" stop-opacity=".18"/><stop offset="1" stop-color="#916a51" stop-opacity="0"/></radialGradient>
+  <linearGradient id="enamel">
+   <stop stop-color="#dca64e"/><stop offset=".036" stop-color="#f1c365"/><stop offset=".15" stop-color="#ffe38e"/><stop offset=".32" stop-color="#fff1b6"/><stop offset=".57" stop-color="#ffde84"/><stop offset=".79" stop-color="#edb852"/><stop offset=".93" stop-color="#d09740"/><stop offset="1" stop-color="#efc87c"/>
+  </linearGradient>
+  <linearGradient id="grip" x2=".85" y2=".7"><stop stop-color="#cd8c36"/><stop offset=".28" stop-color="#ffde7e"/><stop offset=".54" stop-color="#ffe69d"/><stop offset=".88" stop-color="#d49439"/><stop offset="1" stop-color="#f2b95f"/></linearGradient>
+  <linearGradient id="rim">
+   <stop stop-color="#909394"/><stop offset=".09" stop-color="#fff"/><stop offset=".18" stop-color="#dbdfe1"/><stop offset=".26" stop-color="#fff"/><stop offset=".45" stop-color="#b6b6b3"/><stop offset=".55" stop-color="#e5e4df"/><stop offset=".78" stop-color="#939393"/><stop offset=".9" stop-color="#fdfbf7"/><stop offset="1" stop-color="#827762"/>
+  </linearGradient>
+  <linearGradient id="top" x2="0" y2="1"><stop stop-color="#b4a58e"/><stop offset=".19" stop-color="#fff3cc"/><stop offset=".55" stop-color="#fcd274"/><stop offset="1" stop-color="#fff7de"/></linearGradient>
+  <linearGradient id="tube">
+   <stop stop-color="#aa8153"/><stop offset=".11" stop-color="#ffe1a2"/><stop offset=".28" stop-color="#fffbed"/><stop offset=".52" stop-color="#f7d694"/><stop offset=".91" stop-color="#c28c44"/><stop offset="1" stop-color="#ffe3b7"/>
+  </linearGradient>
+  <linearGradient id="shading" x2="0" y2="1">
+   <stop stop-color="#9b4b0c" stop-opacity=".66"/><stop offset=".074" stop-color="#d78323" stop-opacity="0"/><stop offset=".49" stop-color="#d68c38" stop-opacity="0"/><stop offset=".597" stop-color="#d78e27" stop-opacity=".05"/><stop offset=".688" stop-color="#ad631b" stop-opacity=".34"/><stop offset=".74" stop-color="#c07e2c" stop-opacity=".02"/><stop offset=".948" stop-color="#d39342" stop-opacity=".02"/><stop offset="1" stop-color="#884d14" stop-opacity=".54"/>
+  </linearGradient>
+  <path id="flask" d="M42 58Q99 72 156 58L151 135C150 146 147 150 143 156Q138 163 138 170L136 207C135 222 63 222 62 207L60 170Q60 163 55 156C51 150 48 146 47 135Z"/>
+ </defs>
+ <ellipse cx="112" cy="214" rx="76" ry="14" fill="url(#contact)"/>
+ <ellipse cx="100" cy="212" rx="49" ry="9" fill="url(#contact)"/>
+ <path d="M140 73L177 69Q203 68 203 92L201 132Q200 152 177 157L137 166V142L172 135Q179 134 179 126L181 101Q182 93 173 94L142 97Z" fill="#b9792f"/>
+ <path d="M143 74L179 70Q207 68 207 94L204 130Q202 151 183 154L142 162V144L177 137Q185 136 185 127L187 99C188 92 184 88 177 89L144 92Z" fill="url(#grip)"/>
+ <path d="M153 75L179 72Q205 70 204 95L202 127" fill="none" stroke="#fff4c6" stroke-width="2.2" opacity=".68"/>
+ <use href="#flask" fill="url(#enamel)"/>
+ <use href="#flask" fill="url(#shading)"/>
+ <path d="M51 71L56 134Q56 143 61 151" fill="none" stroke="#fff5ce" stroke-width="2.7" opacity=".25" stroke-linecap="round"/>
+ <path d="M42 55Q99 69 156 55V65C145 79 53 79 42 65Z" fill="url(#rim)"/>
+ <path d="M42 62C55 76 145 76 156 62" stroke="white" stroke-width="2" fill="none" opacity=".8"/>
+ <path d="M40 52C40 37 158 37 158 52V60C158 75 40 75 40 60Z" fill="url(#tube)"/>
+ <ellipse cx="99" cy="52" rx="59" ry="13" fill="url(#rim)"/>
+ <ellipse cx="99" cy="50" rx="56" ry="12" fill="url(#top)" stroke="#f3f6f7" stroke-width="2"/>
+ <ellipse cx="99" cy="50" rx="49" ry="9.4" fill="none" stroke="white" stroke-opacity=".82" stroke-width="1.5"/>
+ <path d="M66 49Q68 44 80 44H124L130 48V52Q120 57 76 55L66 53Z" fill="#b88744"/>
+ <path d="M65 48Q67 44 78 43H122Q127 44 129 48Q113 54 65 51Z" fill="#fff4cd"/>
+ <ellipse cx="115" cy="48" rx="10" ry="3.2" fill="#98703d"/>
+ <g transform="rotate(7 115 48)">
+  <path d="M108 15V48Q115 52 122 48V15Z" fill="url(#tube)"/>
+  <ellipse cx="115" cy="15" rx="7" ry="2.7" fill="#f9eebf"/>
+  <ellipse cx="115" cy="15" rx="5.35" ry="1.65" fill="#9f7431"/>
+ </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="prism-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="prism-beam" x1="16" y1="14" x2="52" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#prism-bg)"/>
+  <path d="M32 13L50 46H14L32 13Z" stroke="url(#prism-beam)" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M32 13V46" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M39 29L54 23M42 35L55 33M45 41L54 43" stroke="url(#prism-beam)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M10 32L23 29" stroke="#e2e8f0" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
